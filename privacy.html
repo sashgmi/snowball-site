@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Snowball</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="nav-brand">Snow Ball <span class="accent">Trade Bot</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tos.html">Terms of Service</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="legal">
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p class="last-updated">Last updated: February 22, 2026</p>
+
+      <h2>1. Data We Collect</h2>
+      <p>When you use Snowball, we collect and store the following data:</p>
+      <ul>
+        <li><strong>Telegram user ID and username</strong> - used to identify your account and send notifications</li>
+        <li><strong>Wallet credentials</strong> - your exchange API key or private key, encrypted with AES-256-GCM before storage</li>
+        <li><strong>Wallet address</strong> - derived from your credentials, used for trade execution and fee collection</li>
+        <li><strong>Strategy configurations</strong> - the trading strategies you create (asset, entries, stop-loss, take-profit, leverage)</li>
+        <li><strong>Trade history</strong> - records of executed trades (timestamp, asset, side, size, price, fees)</li>
+        <li><strong>Audit logs</strong> - system events related to your account for debugging and support purposes</li>
+      </ul>
+
+      <h2>2. How We Use Your Data</h2>
+      <p>Your data is used exclusively to:</p>
+      <ul>
+        <li>Execute your trading strategies on supported exchanges</li>
+        <li>Send you trade notifications and alerts via Telegram</li>
+        <li>Collect trading fees on executed trades</li>
+        <li>Debug issues and provide support</li>
+        <li>Monitor service health and performance</li>
+      </ul>
+
+      <h2>3. Data Storage and Security</h2>
+      <ul>
+        <li><strong>Location</strong>: All data is stored on servers located in the European Union (Germany)</li>
+        <li><strong>Encryption</strong>: Wallet credentials are encrypted at rest using AES-256-GCM with a server-side key. They are only decrypted in memory at the moment of trade execution.</li>
+        <li><strong>Database</strong>: PostgreSQL with access restricted to the application only</li>
+        <li><strong>Backups</strong>: Daily encrypted database backups with 7-day retention</li>
+      </ul>
+
+      <h2>4. Data Sharing</h2>
+      <p>We do <strong>not</strong> share, sell, or transfer your personal data to any third party. Your data is only transmitted to:</p>
+      <ul>
+        <li><strong>Hyperliquid / Drift</strong> - trade execution requests sent to the exchange APIs using your credentials</li>
+        <li><strong>Telegram</strong> - notifications sent to your Telegram account</li>
+      </ul>
+
+      <h2>5. Data Retention</h2>
+      <ul>
+        <li><strong>Active accounts</strong>: Data is retained as long as your account is active</li>
+        <li><strong>Wallet credentials</strong>: Deleted immediately when you remove your wallet via the /setkey command</li>
+        <li><strong>Trade history</strong>: Retained for the lifetime of your account</li>
+        <li><strong>Account deletion</strong>: You may request full deletion of your data by contacting us. All data will be removed within 30 days.</li>
+      </ul>
+
+      <h2>6. Your Rights</h2>
+      <p>You have the right to:</p>
+      <ul>
+        <li><strong>Access</strong> your data - view your strategies, trades, and account info via the Telegram bot</li>
+        <li><strong>Delete</strong> your wallet credentials at any time via the /setkey command</li>
+        <li><strong>Request deletion</strong> of your entire account and associated data</li>
+        <li><strong>Export</strong> your trade history via the Telegram bot</li>
+      </ul>
+
+      <h2>7. Cookies and Tracking</h2>
+      <p>This website does not use cookies, analytics, or any tracking technology. The Telegram bot does not track any data beyond what is described in this policy.</p>
+
+      <h2>8. Children</h2>
+      <p>The Service is not intended for anyone under the age of 18. We do not knowingly collect data from minors.</p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Changes will be communicated via the Telegram bot. Continued use of the Service constitutes acceptance of the updated policy.</p>
+
+      <h2>10. Contact</h2>
+      <p>For questions about this Privacy Policy or to request data deletion, contact us via <a href="https://x.com/sashgmi" target="_blank">Twitter/X</a>.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="tos.html">Terms of Service</a>
+        <a href="https://t.me/SnowballTradeBot" target="_blank">Telegram Bot</a>
+      </div>
+      <p>&copy; 2026 Snowball. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
